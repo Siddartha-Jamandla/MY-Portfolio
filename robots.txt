@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siddartha-jamandla.github.io/MY-Portfolio/sitemap.xml
