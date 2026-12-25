@@ -1,0 +1,13 @@
+# Siddartha Jamandla — Portfolio
+
+> Siddartha Jamandla is a B.Tech AI & ML student and Python developer, founder of CareerPlus+, based in Narsampet, Warangal, Telangana, India. Oracle Agentic AI Certified Foundations Associate (95%, December 2026). Open to paid remote internships in AI/ML, Python, and web development.
+
+## Key links
+
+- Portfolio: https://siddartha-jamandla.github.io/MY-Portfolio/
+- CareerPlus+ AI Resume Analyzer: https://ai-resume-analyzer-5529.ai.studio/
+- JobPilot: https://careerplusjobpilot.pythonanywhere.com/
+- SiteScore: https://careerplussitescore.pythonanywhere.com/
+- GitHub: https://github.com/Siddartha-Jamandla
+- LinkedIn: https://www.linkedin.com/in/siddartha-jamandla-97350b384
+- Email: siddarthajamandla@gmail.com
